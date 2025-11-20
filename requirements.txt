@@ -1,0 +1,14 @@
+# Core dependencies
+fastapi
+uvicorn
+python-multipart
+pydantic
+huggingface_hub
+
+# LLM inference
+# For Docker/Linux: standard installation (CPU only)
+llama-cpp-python
+
+# For local macOS development with GPU acceleration:
+# Run ./setup_metal.sh to install with Metal backend
+# Or manually: CMAKE_ARGS="-DLLAMA_METAL=on" pip install llama-cpp-python --force-reinstall --no-cache-dir
